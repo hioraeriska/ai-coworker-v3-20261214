@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the one-liner entry to entry.txt in the output directory."""
+"""Write the AI coworker one-liner entry to entry.txt in the output directory."""
 import os
 from pathlib import Path
 
